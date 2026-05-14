@@ -1,14 +1,22 @@
-# Database Context: zetheta_db
+# Database Context: ZeTheta FinTech Ecosystem
 
-This document summarizes the initial exploration of the `zetheta_db` MySQL database.
+The `zetheta_db` is the backbone of the ZeTheta FinTech platform, supporting gamified simulations, user wallets, and project assessments.
 
-## 1. Environment
-*   **Type:** MariaDB (MySQL)
-*   **Source:** Local XAMPP Server
-*   **Status:** Connection verified and accessible via `root` user.
+## 1. Core Pillars
 
-## 2. Observed Table Structure
-The database contains over 60 tables. The structure indicates a **WordPress + WooCommerce** installation with some custom trading or script-management modules.
+### A. Gamified Simulation Data
+*   **`zethea_2_script_master`**: Master registry of ~60k financial instruments (Stocks, ETFs) for simulation.
+*   **`zethea_2_scrip_transaction`**: Records of "Buy/Sell" actions within the simulations.
+*   **`zethea_2_script_rates`**: Market data feeds used to price simulation trades.
+
+### B. User Economy & WorkBridge
+*   **`zethea_2_wallet_transaction`**: Internal currency for the simulation and platform services.
+*   **`zethea_2_wc_orders`**: Enrollment in experiential programs (Internships/Externships).
+*   **`zethea_2_user_scrip`**: Portfolios built by students during their projects.
+
+## 2. Business Logic for AI
+*   **Simulation vs. Reality:** Transactions in `scrip_transaction` represent simulated market activity.
+*   **Project Assessments:** Orders often represent a student's entry into a specific "WorkBridge" project.
 
 ### A. Core E-Commerce (WooCommerce)
 Tables prefixed with `zethea_2_wc_` and `zethea_2_woocommerce_`:

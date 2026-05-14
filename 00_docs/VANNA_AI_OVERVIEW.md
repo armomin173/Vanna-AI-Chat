@@ -1,14 +1,18 @@
-# Vanna AI: Comprehensive Overview
+# ZeTheta: FinTech & Agentic AI Overview
 
-Vanna AI is an open-source Python framework that allows you to build a **Natural Language to SQL** (Text-to-SQL) interface for your databases. It uses **Retrieval-Augmented Generation (RAG)** to provide highly accurate SQL generation tailored to your specific data schema.
+ZeTheta Algorithms is a FinTech startup pioneering innovation in financial markets through **gamified simulations** and **Agentic AI**. This Vanna AI implementation serves as a core component of the ZeTheta ecosystem, enabling students and professionals to interact with complex financial data using natural language.
 
-## 1. Core Concept: Why Vanna?
-Standard LLMs (like GPT-4 or Gemini) often struggle with complex, custom database schemas because they don't know your specific table names, column meanings, or join logic.
+## 1. Core Mission
+*   **WorkBridge Platform:** Connecting students with employers through project assessments.
+*   **Invisible Financial Institution:** Preparing users for a future where Agentic AI transforms financial operations.
+*   **Financial SLM:** Developing specialized Small Language Models for market participants.
 
-Vanna solves this by:
-1. **Training** on your schema and documentation.
-2. **Retrieving** the right context before asking the LLM to write SQL.
-3. **Learning** from corrections to improve over time.
+## 2. Role of Vanna AI in ZeTheta
+Vanna AI acts as the "Natural Language Interface" to the ZeTheta data lake, allowing users to:
+1.  **Analyze Simulations:** Query performance data from gamified trading exercises.
+2.  **Evaluate Projects:** Assess student work and transaction patterns.
+3.  **Market Research:** Explore the registry of 60,000+ financial instruments.
+
 
 ---
 
