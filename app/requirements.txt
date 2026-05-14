@@ -6,3 +6,5 @@ python-dotenv
 plotly
 pandas
 google-generativeai
+openai
+pinecone
