@@ -1,0 +1,8 @@
+mysql-connector-python
+vanna
+streamlit
+psycopg2-binary
+python-dotenv
+plotly
+pandas
+google-generativeai
